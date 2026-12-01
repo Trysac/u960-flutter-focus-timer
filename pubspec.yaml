@@ -10,7 +10,7 @@ environment:
   sdk: ^3.14.0
 
 dev_dependencies:
-  coverage: 1.16.0
+  coverage: 1.16.2
   kiri_check: 1.4.0
   lints: 6.1.0
   test: 1.33.0
