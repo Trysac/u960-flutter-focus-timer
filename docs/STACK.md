@@ -14,7 +14,7 @@
 | Semgrep CE + OSV-Scanner | The factory's own rules; OSV advisories over `pubspec.lock`. |
 | pub.dev advisories | The security advisories `dart pub get` reports, for every locked package. |
 | gitleaks | Secret scanning locally and in CI. |
-| GitHub Actions + Dependabot | Thin CI wrapper over the local gates; weekly dependency updates. |
+| GitHub Actions | Thin CI wrapper over the local gates. |
 
 ## Discarded
 
