@@ -6,13 +6,21 @@ Local-first Pomodoro engine rebuilt from an append-only event log, with suspend-
 
 Focus timer apps often count ticks in memory, causing them to lose time whenever the operating system suspends the app or a browser tab throttles background timers. This leads to drift between the timer state and reality. This package solves the issue by modeling the timer as an append-only log of timestamped events, allowing the state to be reconstructed deterministically from timestamps.
 
+## Scope and integration
+
+This is the logic core: pure Dart with no Flutter dependency, not an app. In a Flutter app, implement `EventStore` over
+your storage, call `tick` from a timer and when the app resumes, and draw the state it returns. It has not been tested
+on a device.
+
 ## Installation
 
-Add this to your `pubspec.yaml`:
+The package is not on pub.dev. Depend on the repository in `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  trysac_flutter_focus_timer: any
+  trysac_flutter_focus_timer:
+    git:
+      url: https://github.com/Trysac/u960-flutter-focus-timer.git
 ```
 
 ## Usage Example
